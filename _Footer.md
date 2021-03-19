@@ -1,0 +1,1 @@
+contact me my personal discord: Dios Negrura#3592 to fix bugs :D
