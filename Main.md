@@ -1,1 +1,1 @@
-# Welcome _to the_ # LatinRP _wiki!_
+# Welcome _to the_ LatinRP _wiki!_
