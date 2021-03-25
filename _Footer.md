@@ -1,1 +1,1 @@
-contact me my personal discord: Dios Negrura#3592 to fix bugs :D
+contact me my personal discord: NegruraGod#9587#3592 to fix bugs :D
